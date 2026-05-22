@@ -62,13 +62,13 @@ export default function PaymentFailedPage() {
             different payment method.
           </p>
 
-          <button
+          {/* <button
             type="button"
             onClick={retryPayment}
             className="mt-8 inline-flex items-center justify-center rounded-full bg-rose-300 px-6 py-3 text-sm font-semibold text-rose-950 transition hover:bg-rose-200"
           >
             Payment again
-          </button>
+          </button> */}
         </div>
       </main>
     </div>

@@ -54,14 +54,14 @@ export default function StripeSuccessPage() {
             Your payment setup was completed successfully. A confirmation email has
             been sent and your subscription is active.
           </p>
-
+{/* 
           <button
             type="button"
             onClick={goBack}
             className="mt-8 inline-flex items-center justify-center rounded-full border border-white/20 bg-white/10 px-6 py-3 text-sm font-medium text-white transition hover:border-sky-200/60 hover:bg-sky-200/10"
           >
             Back
-          </button>
+          </button> */}
         </div>
       </main>
     </div>

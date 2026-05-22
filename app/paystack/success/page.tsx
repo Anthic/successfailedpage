@@ -55,13 +55,13 @@ export default function PaystackSuccessPage() {
             been sent and your order is now processing.
           </p>
 
-          <button
+          {/* <button
             type="button"
             onClick={goBack}
             className="mt-8 inline-flex items-center justify-center rounded-full border border-white/20 bg-white/10 px-6 py-3 text-sm font-medium text-white transition hover:border-emerald-200/60 hover:bg-emerald-200/10"
           >
             Back
-          </button>
+          </button> */}
         </div>
       </main>
     </div>
