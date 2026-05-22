@@ -42,16 +42,16 @@ export default function StripeSuccessPage() {
 
       <main className="relative z-10 mx-auto flex w-full max-w-3xl flex-col gap-8 px-6 py-16">
         <span className="w-fit rounded-full border border-sky-200/30 bg-sky-200/10 px-4 py-1 text-xs uppercase tracking-[0.2em] text-sky-100/80">
-          Stripe · Success
+          Stripe Setup Success
         </span>
 
         <div className="rounded-3xl border border-white/10 bg-white/10 p-8 shadow-2xl shadow-sky-500/10 backdrop-blur">
           <StripeIcon />
           <h1 className="mt-6 font-display text-3xl text-white sm:text-4xl">
-            Payment successful.
+            Setup Successful.
           </h1>
           <p className="mt-4 text-base leading-relaxed text-white/70">
-            Your payment was completed successfully. A confirmation email has
+            Your payment setup was completed successfully. A confirmation email has
             been sent and your subscription is active.
           </p>
 
